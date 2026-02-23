@@ -1,11 +1,29 @@
-<div align="center">
+# DUY MINH GENSEO – Cloud Edition
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+AI Content & Image Engine tối ưu toàn diện cho SEO 2025, sử dụng Google Gemini API để hoạt động ngay lập tức trên trình duyệt.
 
-  <h1>Built with AI Studio</h2>
+## Tính năng chính
+- **Keyword Intelligence:** Phân tích Search Intent, LSI, Entity bằng Gemini 3.1 Pro.
+- **Outline Builder:** Tạo cấu trúc bài viết chuẩn SEO 2025.
+- **Article Writer:** Viết bài 2000-3000 từ chuyên sâu.
+- **Social Repurpose:** Tự động tạo nội dung Facebook & Zalo OA.
+- **Gemini Image Studio:** Tạo ảnh quảng cáo sản phẩm bằng Gemini 2.5 Flash Image.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Hướng dẫn sử dụng
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. **Cài đặt:**
+   ```bash
+   npm install
+   ```
+2. **Chạy ứng dụng:**
+   ```bash
+   npm run dev
+   ```
+3. **Cấu hình:**
+   - Ứng dụng sử dụng `GEMINI_API_KEY` từ môi trường hệ thống.
+   - Bạn không cần cài đặt thêm bất kỳ công cụ AI cục bộ nào.
+   - Mở trình duyệt tại `http://localhost:3000` và bắt đầu tạo nội dung.
 
-</div>
+## Lưu ý
+- Phiên bản này được tối ưu để chạy trực tiếp trên Cloud Sandbox của Google AI Studio.
+- Nếu bạn muốn sử dụng phiên bản Local AI (Ollama, Stable Diffusion), hãy kiểm tra lịch sử phiên bản trước đó.

@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+.prose h1 { @apply text-4xl font-extrabold tracking-tight mb-8; }
+.prose h2 { @apply text-2xl font-bold tracking-tight mt-12 mb-6; }
+.prose h3 { @apply text-xl font-bold tracking-tight mt-8 mb-4; }
+.prose p { @apply text-zinc-600 leading-relaxed mb-6; }
+.prose ul, .prose ol { @apply mb-6 pl-6; }
+.prose li { @apply mb-2 text-zinc-600; }
+.prose table { @apply w-full border-collapse mb-8; }
+.prose th { @apply bg-zinc-50 p-4 text-left font-bold border border-zinc-200; }
+.prose td { @apply p-4 border border-zinc-200; }
